@@ -1,4 +1,4 @@
-# GitHub for Developers
+# GitHub for Developers   Shige
 
 - Class Date: THIS-DATE
 - Facilitator: @TEACHER-HANDLE
