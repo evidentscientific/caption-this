@@ -1,6 +1,6 @@
 # GitHub for Developers
 
-- Class Date: THIS-DATE
+- Class Date: THIS-DATE 2026/1/26
 - Facilitator: @TEACHER-HANDLE
 
 ## Talk to Us!!
